@@ -30,13 +30,8 @@ I enjoy learning new technologies, solving programming problems, and developing 
 
 Coming soon — I'll be highlighting my best projects here.
 
-### 📈 My GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jhatarun50&show_icons=true&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jhatarun50&layout=compact&theme=github_dark)
-
----
 
 ### 🤝 Connect With Me
 
